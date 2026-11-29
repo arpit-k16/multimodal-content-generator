@@ -1,0 +1,6 @@
+# Python 3.12 recommended (matches the Streamlit Cloud deployment)
+streamlit>=1.40
+requests>=2.31
+pillow>=10.0
+python-dotenv>=1.0
+pytest>=8.0
